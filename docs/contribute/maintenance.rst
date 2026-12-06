@@ -513,7 +513,7 @@ A backport release cherry-picks specific commits onto a ``*.x`` stable branch to
     Conflicts between branches are common, usually around error types or control-flow that diverged.
     After resolving any conflicts, run ``pytest`` to confirm that tests pass.
 
-#.  Add a news fragment in ``news/``, then build the change log:
+#.  Add a news fragment in ``news/``, then build the change log and automatically replace ``0.0.0`` with the version in all files that generate documentation in :file:`src` and :file:`docs`:
 
     .. code-block:: shell
 
@@ -524,6 +524,7 @@ A backport release cherry-picks specific commits onto a ``*.x`` stable branch to
     .. code-block:: shell
 
         git add CHANGES.rst news/
+        git add src/ docs/
         git commit -m "version $VERSION"
         git push  # to PyCalendar/icalendar
 
