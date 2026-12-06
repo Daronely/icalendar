@@ -37,6 +37,12 @@ All :program:`Make` commands use the file :file:`Makefile` at the root of the re
 The :program:`Make` commands may invoke :program:`uv`, :program:`tox`, :program:`Sphinx`, :program:`Vale`, shell commands, and other programs.
 
 
+Help
+''''
+
+.. include:: ../_include/make-help.inc
+
+
 prek
 ----
 
@@ -291,7 +297,7 @@ The following command will check all first-level dependencies in :file:`pyprojec
 
 ..  code-block:: shell
 
-    make dep-check PYTHONVERSION=3.14
+    make dep-check PYTHON_VERSION=3.14
 
 Alternatively, you can use uv commands.
 
