@@ -132,7 +132,7 @@ def test_parameters_are_present(matrix, attribute):
 def test_pypy_is_first(arg_ref, arg_pr):
     """PyPy takes longest to run, so it should be triggered first.
 
-    See https://github.com/collective/icalendar/pull/1239#discussion_r2868711107
+    See https://github.com/PyCalendar/icalendar/pull/1239#discussion_r2868711107
     """
     result = generate_matrix(arg_ref, arg_pr)
     assert result["include"][0]["test_name"] == "pypy3"
