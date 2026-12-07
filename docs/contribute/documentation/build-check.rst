@@ -275,6 +275,8 @@ Document a package
 After adding and configuring a package, it's important to inform other people what the feature does and how to use it.
 
 
+..  _pull-request-previews:
+
 Pull request previews
 ---------------------
 
