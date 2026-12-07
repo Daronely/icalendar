@@ -87,14 +87,15 @@ You can use the ``--no-validate`` flag for the ``git commit`` command.
 Alternatively, configure your editor to use ``--no-validate`` for all commits.
 The screenshot below shows how to configure PyCharm to disable pre-commit by searching for "git commit hooks" in its settings.
 
-.. card::
+..  card::
 
-    .. image:: ../_static/contributing/development-disable-pre-commit.png
+    ..  image:: ../_static/contributing/development-disable-pre-commit.png
         :alt: Disable pre-commit in PyCharm settings
         :target: ../_static/contributing/development-disable-pre-commit.png
 
-    +++
-    *Disable pre-commit in PyCharm settings*
+    ..  card-footer::
+
+        *Disable pre-commit in PyCharm settings*
 
 
 Run tests
