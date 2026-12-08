@@ -118,7 +118,7 @@ New releases
 ------------
 
 This section explains how to create a new release on `PyPI <https://pypi.org/project/icalendar/>`_.
-It includes both final releases—major, minor, and patch—and pre-releases, and follows `PEP 440 <https://peps.python.org/pep-0440/>`_.
+It includes both final releases—major, minor, and patch—and pre-releases, and follows :pep:`440`.
 
 The examples were used for the 8.0.0 release of icalendar, a major release.
 Adjust the examples for the current release as needed.
