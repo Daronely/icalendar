@@ -11,6 +11,16 @@ Change log
 
 .. towncrier release notes start
 
+7.3.3 (2026-12-08)
+------------------
+
+Documentation
+~~~~~~~~~~~~~
+
+- Fixed documentation build on ``7.x`` branch. @stevepiercy (`Issue #2190 <https://github.com/PyCalendar/icalendar/issues/2190>`_)
+- Updated links to and replaced the AI policy documentation with links to the authoritative source `AI Policy <https://pycal.org/ai-policy/>`__. :user:`stevepiercy`
+
+
 7.3.2 (2026-11-20)
 ------------------
 
