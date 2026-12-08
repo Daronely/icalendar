@@ -1,4 +1,4 @@
-""":rfc:`9073` PARTICIPANT component."""
+""":rfc:`9073#section-7.1` PARTICIPANT component."""
 
 from __future__ import annotations
 

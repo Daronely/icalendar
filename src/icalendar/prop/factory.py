@@ -193,8 +193,8 @@ class TypesFactory(CaselessDict):
             "participant-type": "text",
             "resource-type": "text",
             "calendar-address": "cal-address",
-            "styled-description": "text",  # full VALUE dispatch in future
-            "structured-data": "unknown",  # full VALUE dispatch in future
+            "styled-description": "text",  # VALUE can be TEXT or URI; full dispatch tracked in #656
+            "structured-data": "unknown",  # VALUE varies by FMTTYPE; full dispatch tracked in #656
             # Alarm Component Properties
             "action": "text",
             "repeat": "integer",

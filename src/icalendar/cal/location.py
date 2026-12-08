@@ -1,4 +1,4 @@
-""":rfc:`9073` Location component."""
+""":rfc:`9073#section-7.2` Location component."""
 
 from __future__ import annotations
 

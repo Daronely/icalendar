@@ -1,4 +1,4 @@
-""":rfc:`9073` Resource component."""
+""":rfc:`9073#section-7.3` Resource component."""
 
 from __future__ import annotations
 

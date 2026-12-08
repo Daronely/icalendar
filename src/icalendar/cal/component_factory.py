@@ -13,7 +13,7 @@ if TYPE_CHECKING:
 
 
 class ComponentFactory(CaselessDict):
-    """Registered components from :rfc:`7953` and :rfc:`5545`.
+    """Registered components from :rfc:`5545`, :rfc:`7953`, and :rfc:`9073`.
 
     To get a component, use this class as shown below.
 

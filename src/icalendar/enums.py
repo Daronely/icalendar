@@ -644,7 +644,7 @@ class PROXIMITY(StrEnum):
 
     This parameter specifies the type of location-based trigger for a
     :class:`~icalendar.cal.alarm.Alarm` component. Although the RFC requires
-    that when PROXIMITY set, a VLOCATION sub-component must be present to
+    that when PROXIMITY is set, a VLOCATION sub-component must be present to
     define the location, icalendar doesn't enforce that requirement.
 
     Possible values are the following.
