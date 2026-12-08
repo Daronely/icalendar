@@ -172,7 +172,7 @@ However, only people with ``Environments/Configure PyPI`` access can approve an 
             # ...
             "show_version_warning_banner": False,
 
-#.  Update the change log :file:`CHANGES.rst` with the change log entries in :file:`/news` using `towncrier <https://pypi.org/project/towncrier/>`_.
+#.  Automatically replace ``0.0.0`` with the version in all files that generate documentation in :file:`src` and :file:`docs`, and update the change log :file:`CHANGES.rst` with the change log entries in :file:`/news` using `towncrier <https://pypi.org/project/towncrier/>`__.
 
     ..  code-block:: shell
 
@@ -182,7 +182,7 @@ However, only people with ``Environments/Configure PyPI`` access can approve an 
 
     .. code-block:: shell
 
-        git add CHANGES.rst news/ docs/conf.py
+        git add CHANGES.rst docs/ news/ src/
         git add .github/workflows/tests.yml  # Only for a new major release
         git add .github/workflows/documentation.yml  # Only for a new major release
         git commit -m "version $VERSION"
@@ -513,9 +513,11 @@ A backport release cherry-picks specific commits onto a ``*.x`` stable branch to
     Conflicts between branches are common, usually around error types or control-flow that diverged.
     After resolving any conflicts, run ``pytest`` to confirm that tests pass.
 
-#.  Add a news fragment in ``news/``, then build the change log and automatically replace ``0.0.0`` with the version in all files that generate documentation in :file:`src` and :file:`docs`:
+#.  Add a news fragment in :file:`news/`.
 
-    .. code-block:: shell
+#.  Automatically replace ``0.0.0`` with the version in all files that generate documentation in :file:`src` and :file:`docs`, and update the change log :file:`CHANGES.rst` with the change log entries in :file:`/news` using `towncrier <https://pypi.org/project/towncrier/>`__.
+
+    ..  code-block:: shell
 
         make changes
 
@@ -523,8 +525,7 @@ A backport release cherry-picks specific commits onto a ``*.x`` stable branch to
 
     .. code-block:: shell
 
-        git add CHANGES.rst news/
-        git add src/ docs/
+        git add CHANGES.rst docs/ news/ src/
         git commit -m "version $VERSION"
         git push  # to PyCalendar/icalendar
 
