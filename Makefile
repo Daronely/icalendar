@@ -196,7 +196,8 @@ changes-draft: dev
 .PHONY: changes
 changes: dev
 	@test -n "$(VERSION)" || (echo "VERSION is not set. Run 'export VERSION=x.y.z' first." && exit 1)
-	@find src docs -not -path "src/icalendar/tests*" -type f \( -iname \*.py -o -iname \*.rst \) -exec sed -i '' -E "s/:: 0\.0\.0/:: $$VERSION/g" {} \;
+	@if [[ "$$OSTYPE" == 'darwin'* ]]; then MACOS_ARG=" ''"; fi; \
+	find src docs -not -path "src/icalendar/tests*" -type f \( -iname \*.py -o -iname \*.rst \) -exec sed -i $$MACOS_ARG -E "s/:: 0\.0\.0/:: $$VERSION/g" {} \;
 	$(TOWNCRIERPATH) build --version ${VERSION} --yes
 
 .PHONY: new-version
