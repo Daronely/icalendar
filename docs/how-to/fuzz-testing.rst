@@ -129,13 +129,11 @@ Commit the test case and push it to a pull request, so that the error can be saf
 Reproduce fuzzing issues locally
 ================================
 
-To reproduce fuzzing issues locally, first clone `OSS-Fuzz`_ into your home directory, then return to the icalendar directory.
+To reproduce fuzzing issues locally, first clone `OSS-Fuzz`_ into your home directory.
 
 ..  code-block:: shell
 
-    cd ~
-    git clone --depth=1 https://github.com/google/oss-fuzz.git
-    cd -
+    git -C ~ clone --depth=1 https://github.com/google/oss-fuzz.git
 
 Then, from the root of the icalendar repository, run the script :program:`scripts/generate_python_test_cases_from_downloaded_clusterfuzz_test_cases.sh` to generate Python test cases from the downloaded fuzzer test cases.
 
