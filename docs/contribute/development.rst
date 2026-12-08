@@ -66,7 +66,7 @@ The configuration file for pre-commit, :file:`.pre-commit-config.yaml`, is locat
 AI prompt automation
 ''''''''''''''''''''
 
-To comply with the :ref:`artificial-intelligence-policy`, you must include AI prompts in your commit messages.
+To comply with the `AI policy <https://pycal.org/ai-policy/>`__, you must include AI prompts in your commit messages.
 You can automate this by using the :program:`ai-prompt-auto-commit` hooks.
 
 If you use :program:`Claude Code`, recording is automatic, once the repository is prepared.
@@ -87,14 +87,15 @@ You can use the ``--no-validate`` flag for the ``git commit`` command.
 Alternatively, configure your editor to use ``--no-validate`` for all commits.
 The screenshot below shows how to configure PyCharm to disable pre-commit by searching for "git commit hooks" in its settings.
 
-.. card::
+..  card::
 
-    .. image:: ../_static/contributing/development-disable-pre-commit.png
+    ..  image:: ../_static/contributing/development-disable-pre-commit.png
         :alt: Disable pre-commit in PyCharm settings
         :target: ../_static/contributing/development-disable-pre-commit.png
 
-    +++
-    *Disable pre-commit in PyCharm settings*
+    ..  card-footer::
+
+        *Disable pre-commit in PyCharm settings*
 
 
 Run tests
